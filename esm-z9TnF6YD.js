@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-ReYDwGXm.js","./clinica-Df1BUOx5.js","./shared-DqhjeZLK.js","./shared-C_1j-A9_.css","./time-BJpcDZEN.js","./clinica-m5SvzXBp.css"])))=>i.map(i=>d[i]);
+import{c as e,i as t}from"./clinica-Df1BUOx5.js";var n=e(`AppLauncher`,{web:()=>t(()=>import(`./web-ReYDwGXm.js`).then(e=>new e.AppLauncherWeb),__vite__mapDeps([0,1,2,3,4,5]),import.meta.url)});export{n as AppLauncher};
